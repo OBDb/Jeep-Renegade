@@ -14,41 +14,36 @@ test_cases:
     18DAF11004410C0A50
     18DAF11804410C0A50
 - expected_values:
+    RPM: 698
+  response: 18DAF11004410C0AE8
+- expected_values:
     RPM: 767
   response: |-
     18DAF11004410C0C00
     18DAF11804410C0BFC
-- expected_values:
-    RPM: 806
-  response: 18DAF11004410C0C98
 - expected_values:
     RPM: 1037
   response: |-
     18DAF11004410C1048
     18DAF11804410C1034
 - expected_values:
-    RPM: 1237
-  response: 18DAF11004410C1354
-- expected_values:
-    RPM: 1663
+    RPM: 1343
   response: |-
-    18DAF11004410C19FC
-    18DAF11804410C19FC
+    18DAF11004410C14FC
+    18DAF11804410C14FC
+- expected_values:
+    RPM: 1914
+  response: 18DAF11004410C1DE8
 - expected_values:
     RPM: 2028
   response: |-
     18DAF11004410C1FB0
     18DAF11804410C1FB0
 - expected_values:
-    RPM: 2076
+    RPM: 3485
   response: |-
-    18DAF11004410C20A4
-    18DAF11804410C2070
-- expected_values:
-    RPM: 3015
-  response: |-
-    18DAF11004410C2F24
-    18DAF11804410C2F1C
+    18DAF11004410C3670
+    18DAF11804410C3674
 - expected_values:
     RPM: 680
   response: |-
