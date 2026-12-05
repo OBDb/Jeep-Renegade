@@ -4,5 +4,5 @@ test_cases:
     FLI: 33.72549
   response: 18DAF11003412F56
 - expected_values:
-    FLI: 66.66667
-  response: 18DAF11003412FAA
+    FLI: 70.98039
+  response: 18DAF11003412FB5
